@@ -14,19 +14,20 @@ The report contains four pages. Add your real Power BI screenshots to the `Scree
 
 ### 1. Procurement Overview
 
-![Procurement Overview](Screenshots/Procurement_Overview.png)
+refer to the screenshots attached in the repository
 
 ### 2. Supplier Analysis
 
-![Supplier Analysis](Screenshots/Supplier_Analysis.png)
+refer to the screenshots attached in the repository
 
 ### 3. Spend & Cost Analysis
 
-![Spend and Cost Analysis](Screenshots/Spend_Cost_Analysis.png)
+refer to the screenshots attached in the repository
 
 ### 4. Delivery & Quality Analysis
 
-![Delivery and Quality Analysis](Screenshots/Delivery_Quality_Analysis.png)
+refer to the screenshots attached in the repository
+
 
 ---
 
@@ -282,8 +283,6 @@ Use the report to investigate questions such as:
 - How does average delivery lead time vary by supplier?
 - Which suppliers account for more cancelled orders?
 
-**Add three to five specific findings here after reviewing the final charts.** Include the supplier/category name and the value shown in the report. Do not make claims that are not supported by the data.
-
 ## 10. Important Limitations
 
 The measures in this report need to be interpreted carefully:
@@ -305,27 +304,7 @@ The measures in this report need to be interpreted carefully:
 4. Refresh the report if required.
 5. Use the slicers and page navigator to explore the report.
 
-## 12. Repository Structure
-
-After adding the screenshots, organise the repository like this:
-
-```text
-Procurement-Spend-and-Supplier-Analytics/
-│
-├── README.md
-├── Procurement_Spend_and_Supplier_Analytics.pbix
-├── Procurement KPI Analysis Dataset.csv   (only if redistribution is permitted)
-│
-└── Screenshots/
-    ├── Procurement_Overview.png
-    ├── Supplier_Analysis.png
-    ├── Spend_Cost_Analysis.png
-    └── Delivery_Quality_Analysis.png
-```
-
-If the Kaggle dataset's licence does not permit redistribution, do not upload the CSV. Keep the Kaggle source link in this README and explain how to obtain the dataset.
-
-## 13. Conclusion
+13. Conclusion
 
 This project demonstrates the use of Power BI, Power Query, and DAX to prepare procurement data, define business-focused KPIs, and build an interactive multi-page report.
 
